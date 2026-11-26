@@ -1,0 +1,17 @@
+# Python
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+
+# Secrets
+.env
+
+# Node / React
+node_modules/
+dist/
+
+# Data stores
+chroma_data/
+mlruns/
